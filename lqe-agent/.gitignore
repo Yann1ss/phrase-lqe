@@ -1,0 +1,9 @@
+phrase.local.json
+lqe-work/
+__pycache__/
+*.pyc
+phrase-lqe-projects/*/dl/
+phrase-lqe-projects/*/lqe/
+
+phrase-lqe-projects/
+scripts/secrets.json

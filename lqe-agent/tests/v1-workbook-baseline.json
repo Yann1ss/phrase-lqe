@@ -1,0 +1,45 @@
+{
+  "template": "7661894209f4f23b97700060b624615672d13d990ddb3d183bd1528bd8578633",
+  "en-1": {
+    "[Content_Types].xml": "7f494ffef7f8763d50df13560b9fb9dd9d301b90568d5b0078c8bcda174669d9",
+    "_rels/.rels": "c545941ba36c15fcdce4ae4568c663f3ced1a2226ad5082d3fd66b178bfac11a",
+    "xl/_rels/workbook.xml.rels": "9f80b92319d8b9c20f25d718624b941fcbb42403a9f86fe137722889b35d4b87",
+    "xl/styles.xml": "adf746e5656f8285fe13113f56526d19174687ec35c6ecacf8b639cd26f29b4f",
+    "xl/theme/theme1.xml": "d15e8ebf78ef7b9720839d7ae8fdc81a7df5bc24706d8e137df61a5683c358d9",
+    "xl/workbook.xml": "2d7379f177400a690ab4dcbc5601ace195f781bf1781148b9cd7645d886e24e6",
+    "xl/worksheets/sheet1.xml": "e5237d6f9efcb51d29d1918d79216c497b53f34d1bdf1603becdb3c90d9ed34d",
+    "xl/worksheets/sheet2.xml": "39bfd6edf8f1631fc2d57683718d86cff6503818847035212210a0d5bdf05337",
+    "xl/worksheets/sheet3.xml": "98e53238465ef6053f8099bcde033597a746c3a613693a1847ff2206346cc190"
+  },
+  "en-0": {
+    "[Content_Types].xml": "31376d16cf444bfe248cb65b2b310d4ba28ae600940c64010f1f156f9833787f",
+    "_rels/.rels": "c545941ba36c15fcdce4ae4568c663f3ced1a2226ad5082d3fd66b178bfac11a",
+    "xl/_rels/workbook.xml.rels": "d3b58263f0f6fe71647d0431c9bd3d237fac84f69645ab20ddeffea7232374d0",
+    "xl/styles.xml": "f2302fcc63ca395e0078618b73d181d68ca4d02803a1ccdc5c315de1325f7571",
+    "xl/theme/theme1.xml": "d15e8ebf78ef7b9720839d7ae8fdc81a7df5bc24706d8e137df61a5683c358d9",
+    "xl/workbook.xml": "f0c1de3e5807d6d56c6bd29be2b753389c4733e1fc9fc83762973672ac61630e",
+    "xl/worksheets/sheet1.xml": "e5237d6f9efcb51d29d1918d79216c497b53f34d1bdf1603becdb3c90d9ed34d",
+    "xl/worksheets/sheet2.xml": "39bfd6edf8f1631fc2d57683718d86cff6503818847035212210a0d5bdf05337"
+  },
+  "zh_cn-1": {
+    "[Content_Types].xml": "7f494ffef7f8763d50df13560b9fb9dd9d301b90568d5b0078c8bcda174669d9",
+    "_rels/.rels": "c545941ba36c15fcdce4ae4568c663f3ced1a2226ad5082d3fd66b178bfac11a",
+    "xl/_rels/workbook.xml.rels": "9f80b92319d8b9c20f25d718624b941fcbb42403a9f86fe137722889b35d4b87",
+    "xl/styles.xml": "adf746e5656f8285fe13113f56526d19174687ec35c6ecacf8b639cd26f29b4f",
+    "xl/theme/theme1.xml": "d15e8ebf78ef7b9720839d7ae8fdc81a7df5bc24706d8e137df61a5683c358d9",
+    "xl/workbook.xml": "9388e288265e3a61945ac63dca605cff23d44a02fc7630880bdb7e82056ecd76",
+    "xl/worksheets/sheet1.xml": "0c90d7de9ed18ca2ebc76a38edb383d6f194fe9bc8b21bf6c8a3a4cf368dbd22",
+    "xl/worksheets/sheet2.xml": "99af785d81f286df98b7284d2a67c0dd2a2313f12c906d0e85e227106b36f399",
+    "xl/worksheets/sheet3.xml": "8aa9ade006981ec36cffb3dd346265971d08778a23e4e504ab331632809510d1"
+  },
+  "zh_cn-0": {
+    "[Content_Types].xml": "31376d16cf444bfe248cb65b2b310d4ba28ae600940c64010f1f156f9833787f",
+    "_rels/.rels": "c545941ba36c15fcdce4ae4568c663f3ced1a2226ad5082d3fd66b178bfac11a",
+    "xl/_rels/workbook.xml.rels": "d3b58263f0f6fe71647d0431c9bd3d237fac84f69645ab20ddeffea7232374d0",
+    "xl/styles.xml": "f2302fcc63ca395e0078618b73d181d68ca4d02803a1ccdc5c315de1325f7571",
+    "xl/theme/theme1.xml": "d15e8ebf78ef7b9720839d7ae8fdc81a7df5bc24706d8e137df61a5683c358d9",
+    "xl/workbook.xml": "ff11aff03c2e6b788f749c910df423224062012d3359fc3334dc9b3ab86b2318",
+    "xl/worksheets/sheet1.xml": "0c90d7de9ed18ca2ebc76a38edb383d6f194fe9bc8b21bf6c8a3a4cf368dbd22",
+    "xl/worksheets/sheet2.xml": "99af785d81f286df98b7284d2a67c0dd2a2313f12c906d0e85e227106b36f399"
+  }
+}
