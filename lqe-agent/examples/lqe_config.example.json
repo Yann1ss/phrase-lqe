@@ -1,0 +1,23 @@
+{
+  "project": "示例项目UGC",
+  "domain": "游戏/社媒 UGC 活动文案",
+  "src_lang": "zh-CN",
+  "tgt_lang": "th",
+  "threshold": 99,
+  "brief": "示例项目：社交平台UGC活动文案；术语与称号需与术语库一致，风格活泼、简洁，勿增删活动规则含义。",
+  "length_mode": "chars",
+  "severity_penalties": {
+    "SUG": 0,
+    "MIN": 1,
+    "MAJ": 5,
+    "CRT": 10
+  },
+  "category_weights": {},
+  "disabled_categories": [],
+  "custom_categories": [],
+  "tb_path": "glossary.xlsx",
+  "tm_path": "translations.tmx",
+  "tm_fuzzy_threshold": 0.85,
+  "max_note_chars": 60,
+  "taxonomy_version": "v1"
+}
