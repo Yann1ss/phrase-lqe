@@ -2,7 +2,7 @@
 
 把 Phrase Job、CAT 编辑器或项目链接交给智能体，逐段审校译文，每个完成的 Job 生成一份 Excel 记分卡。程序负责拉取双语、召回候选和计算分数，智能体结合语境判断问题，人工复核后可回收反馈。
 
-[下载 v0.4 便携包](https://github.com/Yann1ss/phrase-lqe/releases/download/v0.4/Phrase_LQE_v0.4.zip) · [更新日志与迁移对照](CHANGELOG.md) · [初版手册存档](docs/manual-20260918.md)
+[下载 v0.4 便携包](https://github.com/Yann1ss/phrase-lqe/archive/refs/tags/v0.4.zip) · [更新日志与迁移对照](CHANGELOG.md) · [初版手册存档](docs/manual-20260918.md)
 
 ## 第一次使用
 
